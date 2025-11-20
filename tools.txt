@@ -1,0 +1,6 @@
+SDLC is good
+Linux is open source
+Scripting
+git
+aws
+ec2
