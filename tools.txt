@@ -3,4 +3,4 @@ Linux is open source
 Scripting
 git
 aws
-ec2
+ec2 is virtual servers in the cloud
